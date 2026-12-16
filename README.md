@@ -15,7 +15,7 @@ Los archivos deben estar en la raíz del repositorio: `index.html`, `styles.css`
 
 `trebep.json` contiene el texto del articulado consolidado descargado de la [fuente oficial del BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719), cuya última actualización indicada es la publicada el 25/11/2026. Incluye 101 artículos (1–100 y 47 bis), sus apartados, títulos y capítulos, y las notas de modificación disponibles en la consolidación. La aplicación permite buscar, consultar y abrir cada artículo en el BOE.
 
-Cada bloque permite elegir cinco modelos. Cada modelo presenta 20 preguntas; la selección de preceptos, el planteamiento y el orden de las opciones cambian entre modelos. Las opciones correctas se basan en el texto consolidado y las explicaciones indican el artículo para consultarlo. Cuando un bloque tiene menos de 20 apartados distintos, se añaden preguntas de repaso del mismo título y la pantalla informa de ello. El primer modelo del Título I conserva las 20 preguntas revisadas.
+Cada bloque permite elegir cinco modelos. Cada modelo presenta 20 preguntas. Los enunciados identifican el artículo y apartado concreto; las preguntas de listas especifican la letra cuyo contenido se pide. Las tres respuestas se muestran completas. Una sola opción reproduce el contenido preguntado, y la corrección explica la referencia legal. Cuando un bloque no aporta 20 preceptos diferentes, se incluyen preguntas de repaso y se indica en pantalla. El primer modelo del Título I contiene preguntas específicas revisadas.
 
 El formato toma como referencia el tipo de enunciado usado en cuestionarios oficiales de procesos selectivos del Consorci Hospital General Universitari de València: preguntas directas ligadas a un artículo, opciones de contenido próximo y formulaciones como «señale la respuesta correcta/incorrecta». Por ejemplo, [cuestionario oficial de Auxiliar Administrativo/a (14/06/2025)](https://chguv.san.gva.es/documents/d/chguv/cuestionario-aux-administrativo) y [cuestionario oficial de Administrativo/a (17/05/2025)](https://chguv.san.gva.es/documents/d/chguv/cuestionario-administrativo). Se mantienen tres alternativas A, B y C conforme al formato pedido para esta aplicación.
 
@@ -26,3 +26,4 @@ El historial se guarda localmente en el navegador y dispositivo: nota, bloque, r
 ## Compatibilidad
 
 Diseño adaptable a móviles y ordenadores, con controles nativos, meta viewport y CSS seguro para Safari de iOS. No usa dependencias externas ni rutas absolutas, por lo que funciona bajo la ruta de un repositorio de proyecto de GitHub Pages.
+
