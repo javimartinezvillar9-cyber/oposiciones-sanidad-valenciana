@@ -17,7 +17,7 @@ Los archivos deben estar en la raíz del repositorio: `index.html`, `styles.css`
 
 Cada bloque permite elegir cinco modelos. Cada modelo presenta 20 preguntas. Los enunciados identifican el artículo y apartado concreto; las preguntas de listas especifican la letra cuyo contenido se pide. Las tres respuestas se muestran completas. Una sola opción reproduce el contenido preguntado, y la corrección explica la referencia legal. Cuando un bloque no aporta 20 preceptos diferentes, se incluyen preguntas de repaso y se indica en pantalla. El primer modelo del Título I contiene preguntas específicas revisadas.
 
-El formato toma como referencia el tipo de enunciado usado en cuestionarios oficiales de procesos selectivos del Consorci Hospital General Universitari de València: preguntas directas ligadas a un artículo, opciones de contenido próximo y formulaciones como «señale la respuesta correcta/incorrecta». Por ejemplo, [cuestionario oficial de Auxiliar Administrativo/a (14/06/2025)](https://chguv.san.gva.es/documents/d/chguv/cuestionario-aux-administrativo) y [cuestionario oficial de Administrativo/a (17/05/2025)](https://chguv.san.gva.es/documents/d/chguv/cuestionario-administrativo). Se mantienen tres alternativas A, B y C conforme al formato pedido para esta aplicación.
+El formato toma como referencia convocatorias oficiales del CHGUV, como el [cuestionario de Auxiliar Administrativo/a de 2024](https://chguv.san.gva.es/documents/d/chguv/co-36-22-auxiliar-administrativo): enunciados sobre una regla concreta, opciones completas y preguntas de respuesta correcta o incorrecta. Las preguntas de esta aplicación son originales y se contrastan con el TREBEP consolidado del BOE; se mantienen tres alternativas A, B y C conforme al formato solicitado.
 
 ## Progreso y privacidad
 
@@ -26,4 +26,5 @@ El historial se guarda localmente en el navegador y dispositivo: nota, bloque, r
 ## Compatibilidad
 
 Diseño adaptable a móviles y ordenadores, con controles nativos, meta viewport y CSS seguro para Safari de iOS. No usa dependencias externas ni rutas absolutas, por lo que funciona bajo la ruta de un repositorio de proyecto de GitHub Pages.
+
 
