@@ -4,5 +4,6 @@
 @media(max-width:700px){.test-filters{grid-template-columns:1fr;gap:8px;padding:12px}.test-filters .select-wrap{margin-top:0}.start-test{width:100%}.boe-link{display:inline-block;margin-top:12px}.law-title h2{font-size:17px}.law-card summary{padding:13px 12px;font-size:12px}.law-body{padding:0 12px 13px;font-size:13px}.history{min-width:490px}.q-meta{gap:8px}.q-tag{text-align:right}}
 .block-note{padding:10px 14px;background:#eff8f6;color:#526e69;font-size:12px;line-height:1.45;border-left:3px solid #56a99f}
 .saved-tests{display:grid;gap:8px}.saved-test{border:1px solid #e4e9ef;border-radius:10px;background:#fbfcfd;overflow:hidden}.saved-test summary{padding:13px 14px;font-size:13px;font-weight:700;cursor:pointer}.saved-answers{padding:0 12px 12px}.saved-answer{margin:9px 0;padding:11px;border-radius:8px;font-size:12px;line-height:1.5}.saved-answer p{margin:6px 0;color:#435268}.saved-answer small{color:#718095}.saved-correct{background:#eff9f3}.saved-wrong{background:#fff3f0}.saved-wrong strong{color:#9a4a3c}.saved-correct strong{color:#277348}
-.test-filters{grid-template-columns:minmax(150px,.8fr) minmax(220px,1.7fr) minmax(130px,.7fr) auto}
+.test-filters{grid-template-columns:minmax(150px,.8fr) minmax(170px,1fr) minmax(220px,1.7fr) minmax(130px,.7fr) auto}
 @media(max-width:700px){.test-filters{grid-template-columns:1fr}}
+
